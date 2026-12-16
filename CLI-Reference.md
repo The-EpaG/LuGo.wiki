@@ -15,7 +15,7 @@
 
 ### Command flags
 
-- `install --version <tag>`: tag or version to install (`1.2.3`, `v1.2.3`, exact tag, or `stable` for the latest stable tag).
+- `install --version <tag>`: tag or version to install (`1.2.3`, `v1.2.3`, exact tag, or `stable` for the moving stable tag). Without `--version`, Lugo prefers the `stable` tag if present, otherwise the latest stable semver tag.
 - `install --pre`: include prerelease tags when choosing the latest version.
 - `install --local <path>`: link a local directory instead of cloning a repository.
 - `install --yes`, `upgrade --yes`: approve requested permissions without asking.

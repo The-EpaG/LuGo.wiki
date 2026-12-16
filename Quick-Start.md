@@ -38,7 +38,7 @@ lugo remove my-plugin
 
 ## Installing a tagged plugin
 
-Plugins are installed from semver Git tags:
+Plugins are installed from Git tags. By default Lugo uses the moving `stable` tag if present, otherwise the latest stable semver tag:
 
 ```sh
 lugo install <repo-url> --yes

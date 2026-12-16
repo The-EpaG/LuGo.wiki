@@ -13,7 +13,7 @@ The `version` field in `manifest.json` must match the tag version (ignoring an o
 ## Installing
 
 ```sh
-# latest stable tag (prerelease tags excluded)
+# default: the moving "stable" tag if present, otherwise the latest stable semver tag
 lugo install <repo-url>
 
 # include prerelease tags
@@ -22,7 +22,7 @@ lugo install <repo-url> --pre
 # specific tag/version (1.2.3, v1.2.3, or exact tag name)
 lugo install <repo-url> --version 1.2.3
 
-# latest stable tag (alias)
+# moving stable tag (falls back to the latest stable semver tag if missing)
 lugo install <repo-url> --version stable
 ```
 
