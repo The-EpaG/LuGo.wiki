@@ -24,7 +24,7 @@ If the manifest permissions change, the next run asks again for approval.
 `lugo list` shows the plugin with a local marker:
 
 ```text
-  - Lugo-BasePlugin (v0.0.2) - Example Lugo plugin [local: /path/to/plugin]
+  - Lugo-BasePlugin (v1.0.0) - Example Lugo plugin [local: /path/to/plugin]
 ```
 
 ## Removal

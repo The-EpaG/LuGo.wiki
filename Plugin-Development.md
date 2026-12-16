@@ -11,7 +11,7 @@ A Lugo plugin is a Git repository containing:
 ```json
 {
     "name": "Lugo-BasePlugin",
-    "version": "0.0.2",
+    "version": "1.0.0",
     "command": "lbp",
     "description": "Example Lugo plugin",
     "author": "The-EpaG",

@@ -27,7 +27,7 @@ go build -o lugo .
 ./lugo --version
 ```
 
-Optional: embed a version at build time:
+The default version is stored in `cmd/version.txt` (currently `1.0.0`) and embedded in the binary. You can override it at build time:
 
 ```sh
 go build -ldflags "-X github.com/The-EpaG/Lugo/cmd.appVersion=1.2.3" -o lugo .

@@ -17,7 +17,7 @@ The Lua check needs a Lua interpreter (`lua5.1` in CI); `python3` is used for th
 
 ## CI
 
-`.github/workflows/ci.yml` in `Lugo-BasePlugin` runs `scripts/lint.sh` on push to `main` and on pull requests targeting `main`. CI installs `lua5.1` before running the lint script.
+`.github/workflows/ci.yml` in `Lugo-BasePlugin` runs `scripts/lint.sh` on push to `main` and on pull requests targeting `main`. CI installs `lua5.1` before running the lint script. On push to `main`, after lint passes, a `tag` job reads `version` from `manifest.json`, creates the tag `v<version>` and pushes it; the job fails if that tag already exists.
 
 Automated integration tests for plugins are not part of CI yet. To try your plugin locally, use a local install and run its commands:
 
@@ -36,4 +36,4 @@ go test ./...
 go build -o lugo .
 ```
 
-The repository also includes a `Containerfile` and `scripts/dev.sh` (`test`, `vet`, `build`, `shell`, `image`) to run these checks inside an ephemeral Docker container that mounts only the source tree. CI runs `go vet`, `go test` and `go build` on push to `main` and pull requests targeting `main`.
+The repository also includes a `Containerfile` and `scripts/dev.sh` (`test`, `vet`, `build`, `shell`, `image`) to run these checks inside an ephemeral Docker container that mounts only the source tree. CI runs `go vet`, `go test` and `go build` on push to `main` and pull requests targeting `main`. On push to `main`, after tests pass, a `tag` job reads `cmd/version.txt`, creates the tag `v<version>` and pushes it; the job fails if that tag already exists.
