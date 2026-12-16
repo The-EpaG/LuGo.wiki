@@ -21,6 +21,9 @@ lugo install <repo-url> --pre
 
 # specific tag/version (1.2.3, v1.2.3, or exact tag name)
 lugo install <repo-url> --version 1.2.3
+
+# latest stable tag (alias)
+lugo install <repo-url> --version stable
 ```
 
 Tags are resolved from the remote repository; installation clones exactly the selected tag. Annotated tags are peeled to their commit.
@@ -41,4 +44,4 @@ lugo upgrade [--pre] [--yes] [plugins...]
 
 1. Set `version` in `manifest.json` (for `Lugo-BasePlugin`, the CI tag job reads this value).
 2. Commit and merge to `main`.
-3. On push to `main`, after lint passes, CI creates and pushes the tag `v<version>` automatically. If that tag already exists the job fails: bump `version` before releasing. Manually, the equivalent is `git tag -a v1.2.3 -m "v1.2.3" && git push origin v1.2.3`.
+3. On push to `main`, after CI checks pass, the `tag` job creates and pushes the immutable tag `v<version>`. Only if that push succeeds it also force-updates the moving `stable` tag to the same commit. If `v<version>` already exists the job fails and `stable` is not touched: bump `version` before releasing. Manually, the equivalent is `git tag -a v1.2.3 -m "v1.2.3" && git push origin v1.2.3 && git tag -f -a stable -m "Latest stable release" && git push --force origin refs/tags/stable`.
