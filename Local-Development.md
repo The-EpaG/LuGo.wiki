@@ -17,14 +17,14 @@ What it does:
 
 ## Immediate edits
 
-Because Lugo runs the plugin through the symlink, edits to `main.lua` or `manifest.json` apply on the next run without reinstalling.
+Because LuGo runs the plugin through the symlink, edits to `main.lua` or `manifest.json` apply on the next run without reinstalling.
 
 If the manifest permissions change, the next run asks again for approval.
 
 `lugo list` shows the plugin with a local marker:
 
 ```text
-  - Lugo-BasePlugin (v1.0.0) - Example Lugo plugin [local: /path/to/plugin]
+  - Lugo-BasePlugin (v1.0.1) - Example LuGo plugin [local: /path/to/plugin]
 ```
 
 ## Removal

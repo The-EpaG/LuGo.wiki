@@ -1,10 +1,10 @@
-# Lugo Wiki
+# LuGo Wiki
 
-Lugo is a lightweight CLI written in Go that installs and runs Lua plugins inside a [bubblewrap](https://github.com/containers/bubblewrap) sandbox. Plugins only see the plugin source (read-only), their own data directory, and the folders or network access you explicitly approve.
+**LuGo** (short for **Lua-Go**) is a lightweight CLI written in Go that installs and runs Lua plugins inside a [bubblewrap](https://github.com/containers/bubblewrap) sandbox. The CLI command is `lugo`. Plugins only see the plugin source (read-only), their own data directory, and the folders or network access you explicitly approve.
 
 ## Start here
 
-- [Installation](Installation) — build Lugo from source
+- [Installation](Installation) — build LuGo from source
 - [Quick Start](Quick-Start) — create, link and run a plugin
 - [CLI Reference](CLI-Reference) — commands and flags
 

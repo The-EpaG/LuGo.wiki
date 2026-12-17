@@ -1,4 +1,4 @@
-## Lugo
+## LuGo
 
 - [Home](Home)
 - [Installation](Installation)

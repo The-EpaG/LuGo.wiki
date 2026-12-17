@@ -1,6 +1,6 @@
 # Permissions and Sandbox
 
-Lugo runs plugins inside [bubblewrap](https://github.com/containers/bubblewrap) (`bwrap`) with all namespaces unshared and cleared environment.
+LuGo runs plugins inside [bubblewrap](https://github.com/containers/bubblewrap) (`bwrap`) with all namespaces unshared and cleared environment.
 
 ## Runtime rules
 
@@ -32,10 +32,10 @@ Lugo runs plugins inside [bubblewrap](https://github.com/containers/bubblewrap) 
 
 ## Approvals
 
-- On `lugo install` (and `install --local`) Lugo prints the requested permissions (with resolved paths) and asks for approval.
+- On `lugo install` (and `install --local`) LuGo prints the requested permissions (with resolved paths) and asks for approval.
 - `--yes` approves without prompting. Without a terminal and without `--yes`, installation fails with `confirmation required: run interactively or pass --yes`.
 - Refusing permissions aborts the installation (or upgrade) without modifying installed files.
-- On `upgrade`, if the remote manifest changes permissions, Lugo prints a diff (`+ folder ...`, `~ command ...`, `+ network`, etc.) and asks again. The new approval is stored only after a successful upgrade.
+- On `upgrade`, if the remote manifest changes permissions, LuGo prints a diff (`+ folder ...`, `~ command ...`, `+ network`, etc.) and asks again. The new approval is stored only after a successful upgrade.
 - For local installs, if the manifest permissions change, the next run asks again.
 - Approvals are stored per plugin in `~/.config/lugo/approvals.json` (or `$XDG_CONFIG_HOME/lugo/approvals.json`), with file mode `0600`.
 - "Always" command approvals are stored in the same record and cleared if the manifest permissions change.
@@ -63,7 +63,7 @@ Other:
 
 ## Limits and caveats
 
-- Linux only; requires `bwrap`. If `bwrap` is missing Lugo refuses to run the plugin (fail-closed) unless you explicitly pass `--no-sandbox`.
+- Linux only; requires `bwrap`. If `bwrap` is missing LuGo refuses to run the plugin (fail-closed) unless you explicitly pass `--no-sandbox`.
 - `--no-sandbox` runs the plugin without bubblewrap: filesystem and network isolation no longer apply. Not recommended.
 - No native network library in Lua: network use requires an approved command such as `curl` via `LugoExec`.
 - The plugin data directory `/data` is the only location always writable by the plugin.

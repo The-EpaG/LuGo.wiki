@@ -1,6 +1,6 @@
 # Versioning and Tags
 
-Lugo installs plugins from semver Git tags only.
+LuGo installs plugins from semver Git tags only.
 
 ## Tag format
 

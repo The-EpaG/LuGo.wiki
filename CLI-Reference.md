@@ -15,7 +15,7 @@
 
 ### Command flags
 
-- `install --version <tag>`: tag or version to install (`1.2.3`, `v1.2.3`, exact tag, or `stable` for the moving stable tag). Without `--version`, Lugo prefers the `stable` tag if present, otherwise the latest stable semver tag.
+- `install --version <tag>`: tag or version to install (`1.2.3`, `v1.2.3`, exact tag, or `stable` for the moving stable tag). Without `--version`, LuGo prefers the `stable` tag if present, otherwise the latest stable semver tag.
 - `install --pre`: include prerelease tags when choosing the latest version.
 - `install --local <path>`: link a local directory instead of cloning a repository.
 - `install --yes`, `upgrade --yes`: approve requested permissions without asking.
@@ -30,7 +30,7 @@
 lugo [global flags] <command> [args...]
 ```
 
-The first non-flag argument is matched against the `command` field in installed plugins' `manifest.json` (defaults to the plugin `name`). Lugo forwards the remaining arguments to the plugin's `Commands` table.
+The first non-flag argument is matched against the `command` field in installed plugins' `manifest.json` (defaults to the plugin `name`). LuGo forwards the remaining arguments to the plugin's `Commands` table.
 
 Global flags must come **before** the plugin command:
 
@@ -55,4 +55,4 @@ lugo --net lbp net
 
 - `0`: success.
 - Plugin handler return value: used as exit code (`nil` returns `0`).
-- `1`: Lugo error (unknown command, missing `Commands` table, failed approval, sandbox/runtime error, etc.).
+- `1`: LuGo error (unknown command, missing `Commands` table, failed approval, sandbox/runtime error, etc.).

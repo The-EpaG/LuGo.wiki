@@ -26,9 +26,9 @@ lugo install --local .
 lugo <your-command> help
 ```
 
-## Lugo repository checks
+## LuGo repository checks
 
-In the Lugo repository:
+In the LuGo repository:
 
 ```sh
 go vet ./...

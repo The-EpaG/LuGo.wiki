@@ -43,7 +43,7 @@ echo "hello from the granted folder" > ~/.config/lugo-demo/demo.txt
 lugo lbp folder
 ```
 
-If the folder does not exist, Lugo prints `Skipping unavailable folder ...` and the command reports that the file is missing.
+If the folder does not exist, LuGo prints `Skipping unavailable folder ...` and the command reports that the file is missing.
 
 ### Command approval example
 

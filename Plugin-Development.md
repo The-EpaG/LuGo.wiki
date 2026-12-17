@@ -1,6 +1,6 @@
 # Plugin Development
 
-A Lugo plugin is a Git repository containing:
+A LuGo plugin is a Git repository containing:
 
 - `manifest.json` — metadata and requested permissions
 - `main.lua` — the plugin code, exposing a global `Commands` table
@@ -11,9 +11,9 @@ A Lugo plugin is a Git repository containing:
 ```json
 {
     "name": "Lugo-BasePlugin",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "command": "lbp",
-    "description": "Example Lugo plugin",
+    "description": "Example LuGo plugin",
     "author": "The-EpaG",
     "permissions": {
         "folders": [
@@ -64,22 +64,22 @@ Commands = {
 
 - **Dispatch**: `lugo myplugin greet Bob` calls `Commands.greet` with `args = {"Bob"}` (arguments after the subcommand, 1-indexed table).
 - **Return value**: a number used as the process exit code (`0` success); `nil` is treated as `0`; any other type is an error.
-- **No default command**: if the subcommand is missing or not a function in `Commands`, Lugo exits with an error like `unknown command "foo"; run 'lugo myplugin help' for available commands`.
-- **Help convention**: provide a `help` subcommand listing available commands. Lugo's error messages point users to `lugo <command> help`.
+- **No default command**: if the subcommand is missing or not a function in `Commands`, LuGo exits with an error like `unknown command "foo"; run 'lugo myplugin help' for available commands`.
+- **Help convention**: provide a `help` subcommand listing available commands. LuGo's error messages point users to `lugo <command> help`.
 - **Lua errors** abort the run with a non-zero exit code and show the error message.
 
 There is no `Create` entrypoint: the `Commands` table is the only contract.
 
 ## Plugin files and self-modification
 
-Lugo runs the plugin with its source directory mounted **read-only**. A plugin cannot modify its own files or `manifest.json` without an explicit grant (`--write` on the plugin directory or an approved manifest folder) or `--no-sandbox`. `LugoManifest()` returns a copy of metadata, so changing the returned table does not alter the manifest.
+LuGo runs the plugin with its source directory mounted **read-only**. A plugin cannot modify its own files or `manifest.json` without an explicit grant (`--write` on the plugin directory or an approved manifest folder) or `--no-sandbox`. `LugoManifest()` returns a copy of metadata, so changing the returned table does not alter the manifest.
 
 ## Available Lua libraries
 
-Lugo runs Lua 5.1 through gopher-lua with a restricted library set:
+LuGo runs Lua 5.1 through gopher-lua with a restricted library set:
 
 - available: base (without `os.execute`), `package`, `table`, `string`, `math`, `coroutine`, `io` (without `io.popen`), `os` (without `execute`)
 - not loaded: `debug`
 - no built-in socket/HTTP library: network access happens through approved commands using `LugoExec` (for example `curl`)
 
-See [Host API](Host-API) for the Lugo-specific functions.
+See [Host API](Host-API) for the LuGo-specific functions.

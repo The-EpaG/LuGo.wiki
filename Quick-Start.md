@@ -17,7 +17,7 @@ This clones the `Lugo-BasePlugin` template (you can override it with `--template
 lugo install --local .
 ```
 
-Lugo validates `manifest.json`, creates a symlink in its plugin directory and prints a warning that local installs are for development only. As part of installation it shows the requested permissions; approve them (or pass `--yes` for non-interactive use).
+LuGo validates `manifest.json`, creates a symlink in its plugin directory and prints a warning that local installs are for development only. As part of installation it shows the requested permissions; approve them (or pass `--yes` for non-interactive use).
 
 ## 3. Run a command
 
@@ -25,7 +25,7 @@ Lugo validates `manifest.json`, creates a symlink in its plugin directory and pr
 lugo my-plugin help
 ```
 
-The first argument after the plugin command is the subcommand. If the subcommand is missing or unknown Lugo exits with an error suggesting `help`.
+The first argument after the plugin command is the subcommand. If the subcommand is missing or unknown LuGo exits with an error suggesting `help`.
 
 ## 4. Inspect and remove
 
@@ -38,7 +38,7 @@ lugo remove my-plugin
 
 ## Installing a tagged plugin
 
-Plugins are installed from Git tags. By default Lugo uses the moving `stable` tag if present, otherwise the latest stable semver tag:
+Plugins are installed from Git tags. By default LuGo uses the moving `stable` tag if present, otherwise the latest stable semver tag:
 
 ```sh
 lugo install <repo-url> --yes

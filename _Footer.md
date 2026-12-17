@@ -1,1 +1,1 @@
-Lugo — lightweight Lua plugin runner with a bubblewrap sandbox.
+LuGo — lightweight Lua plugin runner with a bubblewrap sandbox.

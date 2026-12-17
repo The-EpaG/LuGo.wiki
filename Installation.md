@@ -1,6 +1,6 @@
 # Installation
 
-Lugo is currently built from source.
+LuGo (short for Lua-Go) is currently built from source. The CLI command is `lugo`.
 
 ## Requirements
 
@@ -21,16 +21,16 @@ sudo pacman -S bubblewrap
 ## Build from source
 
 ```sh
-git clone https://github.com/The-EpaG/Lugo.git
-cd Lugo
+git clone https://github.com/The-EpaG/LuGo.git
+cd LuGo
 go build -o lugo .
 ./lugo --version
 ```
 
-The default version is stored in `cmd/version.txt` (currently `1.0.0`) and embedded in the binary. You can override it at build time:
+The default version is stored in `cmd/version.txt` (currently `1.0.2`) and embedded in the binary. You can override it at build time:
 
 ```sh
-go build -ldflags "-X github.com/The-EpaG/Lugo/cmd.appVersion=1.2.3" -o lugo .
+go build -ldflags "-X github.com/The-EpaG/LuGo/cmd.appVersion=1.2.3" -o lugo .
 ```
 
 ## Next step
