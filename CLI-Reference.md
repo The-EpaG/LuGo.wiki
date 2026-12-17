@@ -6,7 +6,7 @@
 | --- | --- |
 | `lugo install <url> [--version <tag>] [--pre] [--yes]` | Install a plugin from a Git repository at a semver tag |
 | `lugo install --local <path> [--yes]` | Development install: create a symlink to a local plugin directory |
-| `lugo new <name> [dir] [--template <url>]` | Create a new plugin from the `Lugo-BasePlugin` template |
+| `lugo new <name> [dir] [--template <url>]` | Create a new plugin from the `LuGo-BasePlugin` template |
 | `lugo list` | List installed plugins with description and `[local: /path]` marker |
 | `lugo update [--pre] [plugins...]` | Check the remote for a newer semver tag |
 | `lugo upgrade [--pre] [--yes] [plugins...]` | Upgrade plugins to the latest tag (with backup/rollback) |
@@ -19,7 +19,7 @@
 - `install --pre`: include prerelease tags when choosing the latest version.
 - `install --local <path>`: link a local directory instead of cloning a repository.
 - `install --yes`, `upgrade --yes`: approve requested permissions without asking.
-- `new --template <url>`: template repository URL (default: `https://github.com/The-EpaG/Lugo-BasePlugin.git`).
+- `new --template <url>`: template repository URL (default: `https://github.com/The-EpaG/LuGo-BasePlugin.git`).
 - `update --pre`, `upgrade --pre`: consider prerelease tags.
 - `remove --yes`: remove without confirmation (required in non-interactive mode).
 - `remove --keep-data`: keep the plugin data directory.

@@ -10,7 +10,7 @@ A LuGo plugin is a Git repository containing:
 
 ```json
 {
-    "name": "Lugo-BasePlugin",
+    "name": "LuGo-BasePlugin",
     "version": "1.0.1",
     "command": "lbp",
     "description": "Example LuGo plugin",

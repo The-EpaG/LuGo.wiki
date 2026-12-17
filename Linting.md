@@ -1,6 +1,6 @@
 # Linting
 
-## Plugin linting (`Lugo-BasePlugin`)
+## Plugin linting (`LuGo-BasePlugin`)
 
 The template repository includes `scripts/lint.sh`:
 
@@ -17,7 +17,7 @@ The Lua check needs a Lua interpreter (`lua5.1` in CI); `python3` is used for th
 
 ## CI
 
-`.github/workflows/ci.yml` in `Lugo-BasePlugin` runs `scripts/lint.sh` on push to `main` and on pull requests targeting `main`. CI installs `lua5.1` before running the lint script. On push to `main`, after lint passes, a `tag` job reads `version` from `manifest.json`, creates and pushes the tag `v<version>`, then force-updates the moving `stable` tag only if the version tag push succeeded; the job fails if that tag already exists (leaving `stable` untouched).
+`.github/workflows/ci.yml` in `LuGo-BasePlugin` runs `scripts/lint.sh` on push to `main` and on pull requests targeting `main`. CI installs `lua5.1` before running the lint script. On push to `main`, after lint passes, a `tag` job reads `version` from `manifest.json`, creates and pushes the tag `v<version>`, then force-updates the moving `stable` tag only if the version tag push succeeded; the job fails if that tag already exists (leaving `stable` untouched).
 
 Automated integration tests for plugins are not part of CI yet. To try your plugin locally, use a local install and run its commands:
 

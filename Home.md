@@ -16,7 +16,7 @@
 - [Versioning and Tags](Versioning-and-Tags) — semver tags, `update`, `upgrade`
 - [Local Development](Local-Development) — `lugo install --local`
 - [Linting](Linting) — lint script and CI
-- [Examples](Examples) — walkthrough of `Lugo-BasePlugin`
+- [Examples](Examples) — walkthrough of `LuGo-BasePlugin`
 
 ## Reference
 

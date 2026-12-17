@@ -43,4 +43,4 @@ The file is written atomically with mode `0600` (directory `0700`).
 
 ### Default template
 
-`lugo new` clones `https://github.com/The-EpaG/Lugo-BasePlugin.git` by default. Override with `--template <url>` (for example a local path or another Git URL).
+`lugo new` clones `https://github.com/The-EpaG/LuGo-BasePlugin.git` by default. Override with `--template <url>` (for example a local path or another Git URL).

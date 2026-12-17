@@ -9,7 +9,7 @@ lugo new my-plugin
 cd my-plugin
 ```
 
-This clones the `Lugo-BasePlugin` template (you can override it with `--template <url>`), resets `name`/`command` in `manifest.json`, clears the demo permissions, sets `author` from `git config user.name`, and creates an initial Git commit.
+This clones the `LuGo-BasePlugin` template (you can override it with `--template <url>`), resets `name`/`command` in `manifest.json`, clears the demo permissions, sets `author` from `git config user.name`, and creates an initial Git commit.
 
 ## 2. Link it for local development
 

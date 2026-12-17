@@ -1,6 +1,6 @@
 # Examples
 
-`Lugo-BasePlugin` is the reference template and a set of runnable examples. Its `manifest.json` requests:
+`LuGo-BasePlugin` is the reference template and a set of runnable examples. Its `manifest.json` requests:
 
 ```json
 "permissions": {
@@ -15,7 +15,7 @@
 Install it locally to try the examples:
 
 ```sh
-lugo install --local /path/to/Lugo-BasePlugin --yes
+lugo install --local /path/to/LuGo-BasePlugin --yes
 ```
 
 ## Commands
@@ -56,7 +56,7 @@ lugo lbp exec-ask
 asks:
 
 ```text
-Plugin "Lugo-BasePlugin" wants to run: uname -s. Allow? [y]es/[n]o/[a]lways
+Plugin "LuGo-BasePlugin" wants to run: uname -s. Allow? [y]es/[n]o/[a]lways
 ```
 
 - `y`: runs once
